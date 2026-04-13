@@ -1,11 +1,7 @@
-'''import streamlit as st  
-st.title("Welcome to the website")
-name = st.text_input("Enter your name:")
-st.write(name)'''
-import streamlit as st  #this library is for website
+import streamlit as st 
 import google.generativeai as genai
-from PIL import Image # PIL - Python Image Library - this is the library for img analysis
-genai.configure(api_key="AIzaSyAlBSBJTJK1fflXebjYnhtNiiVmpTRfea4")
+from PIL import Image
+genai.configure(api_key=" ")
 model=genai.GenerativeModel("gemini-2.5-flash")
 st.title("Image Q&A WITH GEMINI")
 a=st.file_uploader("Upload an image", type=["jpg", "jpeg", "png","webp"])
